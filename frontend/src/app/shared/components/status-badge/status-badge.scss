@@ -1,0 +1,65 @@
+
+:host {
+  display: inline-flex;
+  max-width: 100%;
+}
+
+.status-badge {
+  // Variante padrão
+  --status-badge-color: var(--app-neutral-on-soft);
+  --status-badge-background: var(--app-neutral-soft);
+
+  display: inline-flex;
+  align-items: center;
+  gap: var(--app-space-1);
+
+  padding: var(--app-space-1) var(--app-space-2);
+  border-radius: var(--app-radius-full);
+
+  background-color: var(--status-badge-background);
+  color: var(--status-badge-color);
+
+  font-size: var(--app-font-size-sm);
+  font-weight: var(--app-font-weight-medium);
+  line-height: var(--app-line-height-normal);
+
+  // Variantes semânticas
+  &[data-variant='primary'] {
+    --status-badge-color: var(--app-primary-on-soft);
+    --status-badge-background: var(--app-primary-soft);
+  }
+
+  &[data-variant='info'] {
+    --status-badge-color: var(--app-info-on-soft);
+    --status-badge-background: var(--app-info-soft);
+  }
+
+  &[data-variant='success'] {
+    --status-badge-color: var(--app-success-on-soft);
+    --status-badge-background: var(--app-success-soft);
+  }
+
+  &[data-variant='warning'] {
+    --status-badge-color: var(--app-warning-on-soft);
+    --status-badge-background: var(--app-warning-soft);
+  }
+
+  &[data-variant='danger'] {
+    --status-badge-color: var(--app-danger-on-soft);
+    --status-badge-background: var(--app-danger-soft);
+  }
+}
+
+.status-badge-dot {
+  width: 6px;
+  height: 6px;
+  flex-shrink: 0;
+
+  border-radius: var(--app-radius-full);
+  background-color: currentColor;
+}
+
+.status-badge-label {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}

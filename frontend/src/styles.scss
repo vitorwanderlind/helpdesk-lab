@@ -1,5 +1,12 @@
 
-@use '@angular/material' as mat;
+@use './styles/theme/colors';
+@use './styles/theme/dark';
+@use './styles/theme/spacing';
+@use './styles/theme/borders';
+@use './styles/theme/layout';
+@use './styles/theme/typography';
+@use './styles/base/page';
+@use './styles/theme/material';
 
 // Tipografia local
 @import '@fontsource/roboto/latin-300.css';
@@ -15,28 +22,22 @@
 html {
   height: 100%;
   font-size: 14px;
-
-  @include mat.theme(
-    (
-      color: (
-        primary: mat.$azure-palette,
-        tertiary: mat.$blue-palette,
-      ),
-      typography: Roboto,
-      density: 0,
-    )
-  );
+  color-scheme: light;
+  @include material.apply-theme;
+}
+html[data-theme='dark'] {
+  color-scheme: dark;
 }
 
 // Estilos globais
 body {
   margin: 0;
   min-height: 100%;
-  color-scheme: light;
 
-  background-color: var(--mat-sys-surface);
-  color: var(--mat-sys-on-surface);
+  background-color: var(--app-background);
+  color: var(--app-text-primary);
   font: var(--mat-sys-body-medium);
+  font-family: var(--app-font-family);
 }
 
 * {

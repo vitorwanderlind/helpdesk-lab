@@ -1,0 +1,27 @@
+
+<article class="stat-card" [attr.data-variant]="variant()">
+  <div class="stat-card-header">
+    <span class="stat-card-title">
+      {{ title() }}
+    </span>
+
+    <div class="stat-card-icon">
+      <mat-icon
+        fontSet="material-symbols-outlined"
+        aria-hidden="true"
+      >
+        {{ icon() }}
+      </mat-icon>
+    </div>
+  </div>
+
+  <div class="stat-card-value">
+    {{ value() }}
+  </div>
+
+  @if (description()) {
+    <p class="stat-card-description">
+      {{ description() }}
+    </p>
+  }
+</article>

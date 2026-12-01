@@ -1,0 +1,115 @@
+
+<mat-toolbar class="topbar">
+
+  <div class="topbar-left">
+
+    <button
+      mat-icon-button
+      type="button"
+      [matTooltip]="sidebarOpen() ? 'Ocultar menu' : 'Exibir menu'"
+      [attr.aria-label]="sidebarOpen() ? 'Ocultar menu' : 'Exibir menu'"
+      [attr.aria-expanded]="sidebarOpen()"
+      aria-controls="main-sidebar"
+      (click)="toggleMenu()"
+    >
+      <mat-icon fontSet="material-symbols-outlined">
+        menu
+      </mat-icon>
+    </button>
+
+    <span class="topbar-title">
+      Painel administrativo
+    </span>
+
+  </div>
+
+  <div class="topbar-right">
+
+    <button
+      mat-icon-button
+      type="button"
+      [matTooltip]="
+        themeService.isDark()
+          ? 'Ativar tema claro'
+          : 'Ativar tema escuro'
+      "
+      [attr.aria-label]="
+        themeService.isDark()
+          ? 'Ativar tema claro'
+          : 'Ativar tema escuro'
+      "
+      (click)="themeService.toggleTheme()"
+    >
+      <mat-icon fontSet="material-symbols-outlined">
+        {{ themeService.isDark() ? 'light_mode' : 'dark_mode' }}
+      </mat-icon>
+    </button>
+
+    <button
+      mat-icon-button
+      type="button"
+      matTooltip="Notificações"
+      aria-label="Notificações"
+      [matMenuTriggerFor]="notificationsMenu"
+    >
+      <mat-icon fontSet="material-symbols-outlined">
+        notifications
+      </mat-icon>
+    </button>
+
+    <div class="separator"></div>
+
+    <button
+      type="button"
+      class="profile-button"
+      aria-label="Menu do usuário"
+      [matMenuTriggerFor]="profileMenu"
+    >
+      <div class="avatar">
+        AD
+      </div>
+
+      <div class="profile-info">
+        <span class="profile-name">Administrador</span>
+        <span class="profile-role">Perfil de acesso</span>
+      </div>
+
+      <mat-icon fontSet="material-symbols-outlined">
+        expand_more
+      </mat-icon>
+    </button>
+
+  </div>
+
+</mat-toolbar>
+
+<mat-menu #notificationsMenu="matMenu">
+  <button mat-menu-item disabled>
+    Nenhuma notificação disponível
+  </button>
+</mat-menu>
+
+<mat-menu #profileMenu="matMenu">
+
+  <button mat-menu-item disabled>
+    <mat-icon fontSet="material-symbols-outlined">
+      person
+    </mat-icon>
+    Meu perfil
+  </button>
+
+  <button mat-menu-item disabled>
+    <mat-icon fontSet="material-symbols-outlined">
+      settings
+    </mat-icon>
+    Preferências
+  </button>
+
+  <button mat-menu-item disabled>
+    <mat-icon fontSet="material-symbols-outlined">
+      logout
+    </mat-icon>
+    Sair
+  </button>
+
+</mat-menu>

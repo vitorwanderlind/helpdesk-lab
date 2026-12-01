@@ -1,0 +1,20 @@
+
+:root {
+  // Sidebar
+  --app-sidebar-width: 260px;
+
+  // Topbar
+  --app-topbar-height: 64px;
+  --app-topbar-height-mobile: 56px;
+
+  // Conteúdo
+  --app-content-padding: var(--app-space-6);
+  --app-content-padding-mobile: var(--app-space-4);
+
+  // Navegação
+  --app-menu-item-height: 44px;
+
+  // Identidade visual
+  --app-brand-icon-size: 40px;
+  --app-avatar-size: 36px;
+}

@@ -1,0 +1,82 @@
+
+<app-page-header
+  title="Chamados"
+  description="Gerenciamento dos chamados de suporte."
+>
+  <button
+    page-actions
+    matButton="text"
+    type="button"
+    [disabled]="loading() || isEmpty()"
+    (click)="simulateEmpty()"
+  >
+    Simular vazio
+  </button>
+
+  <button
+    page-actions
+    matButton="outlined"
+    type="button"
+    [disabled]="loading()"
+    (click)="simulateLoading()"
+  >
+    <mat-icon fontSet="material-symbols-outlined">
+      refresh
+    </mat-icon>
+    Atualizar
+  </button>
+
+  <button
+    page-actions
+    matButton="filled"
+    type="button"
+  >
+    <mat-icon fontSet="material-symbols-outlined">
+      add
+    </mat-icon>
+    Novo chamado
+  </button>
+</app-page-header>
+
+<section
+  class="status-preview"
+  [attr.aria-busy]="loading()"
+>
+  @if (loading()) {
+    <app-loading-state
+      title="Carregando chamados..."
+      description="Aguarde enquanto buscamos os registros."
+    />
+  } @else if (isEmpty()) {
+    <app-empty-state
+      title="Nenhum chamado encontrado"
+      description="Não existem registros disponíveis para exibição."
+      icon="inbox"
+    >
+      <button
+        empty-actions
+        matButton="outlined"
+        type="button"
+        (click)="simulateLoading()"
+      >
+        <mat-icon fontSet="material-symbols-outlined">
+          refresh
+        </mat-icon>
+        Atualizar registros
+      </button>
+    </app-empty-state>
+  } @else {
+    <h2 class="section-title">
+      Status dos chamados
+    </h2>
+
+    <div class="status-list">
+      @for (status of statuses(); track status) {
+        <app-status-badge
+          [label]="statusConfig[status].label"
+          [variant]="statusConfig[status].variant"
+        />
+      }
+    </div>
+  }
+</section>

@@ -1,0 +1,50 @@
+
+html[data-theme='dark'] {
+  // Identidade visual
+  --app-primary: #60a5fa;
+  --app-primary-soft: #1e3a5f;
+  --app-on-primary: #0f172a;
+
+  // Superfícies
+  --app-background: #0f172a;
+  --app-surface: #1e293b;
+  --app-surface-hover: #334155;
+
+  // Textos
+  --app-text-primary: #f1f5f9;
+  --app-text-secondary: #94a3b8;
+
+  // Bordas e foco
+  --app-border: #334155;
+  --app-focus-ring: #93c5fd;
+
+  // Sidebar
+  --app-sidebar-bg: #111827;
+  --app-sidebar-text: #cbd5e1;
+  --app-sidebar-text-muted: #94a3b8;
+  --app-sidebar-border: #334155;
+  --app-sidebar-hover: #1e293b;
+
+  // Cores semânticas
+  --app-success: #34d399;
+  --app-warning: #fbbf24;
+  --app-danger: #f87171;
+  --app-info: #22d3ee;
+
+  // Superfícies semânticas
+  --app-success-soft: #064e3b;
+  --app-warning-soft: #78350f;
+  --app-danger-soft: #7f1d1d;
+  --app-info-soft: #164e63;
+
+  // Textos sobre superfícies semânticas
+  --app-primary-on-soft: #bfdbfe;
+  --app-success-on-soft: #a7f3d0;
+  --app-warning-on-soft: #fde68a;
+  --app-danger-on-soft: #fecaca;
+  --app-info-on-soft: #a5f3fc;
+
+  // Variante neutra
+  --app-neutral-soft: #334155;
+  --app-neutral-on-soft: #cbd5e1;
+}

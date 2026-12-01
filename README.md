@@ -188,3 +188,7 @@ A evolução do laboratório poderá incluir:
 O HelpDesk Lab é um ambiente de aprendizado contínuo. Seu objetivo é compreender os conceitos e as boas práticas de desenvolvimento de software por meio da implementação progressiva de funcionalidades.
 
 O código pode ser modificado e refatorado conforme novos conhecimentos forem adquiridos.
+
+## Documentação técnica
+
+- [Design System do frontend](docs/design-system.md)

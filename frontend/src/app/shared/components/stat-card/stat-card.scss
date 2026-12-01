@@ -1,0 +1,93 @@
+
+:host {
+  display: block;
+  min-width: 0;
+  height: 100%;
+}
+
+.stat-card {
+  // Variante padrão
+  --stat-card-color: var(--app-primary-on-soft);
+  --stat-card-background: var(--app-primary-soft);
+
+  display: flex;
+  flex-direction: column;
+  gap: var(--app-space-3);
+  height: 100%;
+  padding: var(--app-space-5);
+
+  background-color: var(--app-surface);
+  border: var(--app-border-width) solid var(--app-border);
+  border-radius: var(--app-radius-lg);
+
+  // Variantes semânticas
+  &[data-variant='info'] {
+    --stat-card-color: var(--app-info-on-soft);
+    --stat-card-background: var(--app-info-soft);
+  }
+
+  &[data-variant='success'] {
+    --stat-card-color: var(--app-success-on-soft);
+    --stat-card-background: var(--app-success-soft);
+  }
+
+  &[data-variant='warning'] {
+    --stat-card-color: var(--app-warning-on-soft);
+    --stat-card-background: var(--app-warning-soft);
+  }
+
+  &[data-variant='danger'] {
+    --stat-card-color: var(--app-danger-on-soft);
+    --stat-card-background: var(--app-danger-soft);
+  }
+}
+
+.stat-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--app-space-3);
+}
+
+.stat-card-title {
+  color: var(--app-text-secondary);
+  font-size: var(--app-font-size-base);
+  font-weight: var(--app-font-weight-medium);
+  line-height: var(--app-line-height-normal);
+}
+
+.stat-card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+
+  border-radius: var(--app-radius-md);
+  background-color: var(--stat-card-background);
+  color: var(--stat-card-color);
+
+  mat-icon {
+    width: 24px;
+    height: 24px;
+    font-size: 24px;
+  }
+}
+
+.stat-card-value {
+  color: var(--app-text-primary);
+  font-size: var(--app-font-size-3xl);
+  font-weight: var(--app-font-weight-bold);
+  line-height: var(--app-line-height-tight);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+
+.stat-card-description {
+  margin: 0;
+  color: var(--app-text-secondary);
+  font-size: var(--app-font-size-sm);
+  line-height: var(--app-line-height-normal);
+}

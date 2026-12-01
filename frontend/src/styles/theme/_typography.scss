@@ -1,0 +1,38 @@
+
+:root {
+  // Família tipográfica
+  --app-font-family: 'Roboto', Arial, sans-serif;
+
+  // Tamanhos
+  --app-font-size-xs: 11px;
+  --app-font-size-sm: 12px;
+  --app-font-size-md: 13px;
+  --app-font-size-base: 14px;
+  --app-font-size-lg: 16px;
+  --app-font-size-xl: 20px;
+  --app-font-size-2xl: 24px;
+  --app-font-size-3xl: 32px;
+
+  // Pesos
+  --app-font-weight-light: 300;
+  --app-font-weight-regular: 400;
+  --app-font-weight-medium: 500;
+  --app-font-weight-semibold: 600;
+  --app-font-weight-bold: 700;
+
+  // Altura de linha
+  --app-line-height-tight: 1.2;
+  --app-line-height-normal: 1.5;
+  --app-line-height-relaxed: 1.75;
+
+  // Espaçamento entre caracteres
+  --app-letter-spacing-normal: 0;
+  --app-letter-spacing-wide: 1px;
+
+  // Tokens semânticos
+  --app-page-title-size: var(--app-font-size-2xl);
+  --app-page-title-weight: var(--app-font-weight-semibold);
+
+  --app-section-title-size: var(--app-font-size-xl);
+  --app-section-title-weight: var(--app-font-weight-semibold);
+}

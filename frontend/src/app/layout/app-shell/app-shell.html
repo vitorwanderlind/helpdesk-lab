@@ -1,0 +1,32 @@
+
+<mat-sidenav-container class="app-shell">
+
+  <mat-sidenav
+    id="main-sidebar"
+    class="sidebar"
+    [mode]="isCompact() ? 'over' : 'side'"
+    [opened]="sidebarOpen()"
+    (openedChange)="sidebarOpen.set($event)"
+    >
+    <app-sidebar
+        (itemSelected)="onMenuItemSelected()"
+    ></app-sidebar>
+    </mat-sidenav>
+
+  <mat-sidenav-content class="main-container">
+
+    <app-topbar
+      [sidebarOpen]="sidebarOpen()"
+      (menuToggle)="toggleSidebar()"
+    ></app-topbar>
+
+    <main class="main-content">
+      <router-outlet></router-outlet>
+    </main>
+
+    <footer class="footer">
+      HelpDesk Lab
+    </footer>
+
+    </mat-sidenav-content>
+</mat-sidenav-container>

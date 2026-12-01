@@ -1,0 +1,15 @@
+
+.status-preview {
+  padding: var(--app-space-6);
+
+  background-color: var(--app-surface);
+  border: var(--app-border-width) solid var(--app-border);
+  border-radius: var(--app-radius-lg);
+}
+
+.status-list {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--app-space-3);
+}

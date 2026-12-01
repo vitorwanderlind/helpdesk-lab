@@ -2,6 +2,37 @@
 <!doctype html>
 <html lang="pt-BR">
   <head>
+
+    <script>
+      try {
+        const theme = localStorage.getItem('helpdesk-lab.theme');
+
+        document.documentElement.setAttribute(
+          'data-theme',
+          theme === 'dark' ? 'dark' : 'light'
+        );
+      } catch {
+        document.documentElement.setAttribute(
+          'data-theme',
+          'light'
+        );
+      }
+    </script>
+
+
+    <style>
+      html {
+        background-color: #f5f7fb;
+        color-scheme: light;
+      }
+
+      html[data-theme='dark'] {
+        background-color: #0f172a;
+        color-scheme: dark;
+      }
+    </style>
+
+
     <meta charset="utf-8" />
 
     <title>HelpDesk Lab</title>

@@ -1,0 +1,37 @@
+
+@use '@angular/material' as mat;
+
+@mixin apply-theme {
+  // Tema base do Angular Material
+  @include mat.theme(
+    (
+      color: (
+        primary: mat.$azure-palette,
+        tertiary: mat.$blue-palette,
+      ),
+      typography: Roboto,
+      density: 0,
+    )
+  );
+
+  // Integração com nosso Design System
+  @include mat.theme-overrides(
+    (
+      primary: var(--app-primary),
+      on-primary: var(--app-on-primary),
+      primary-container: var(--app-primary-soft),
+      on-primary-container: var(--app-text-primary),
+
+      background: var(--app-background),
+      on-background: var(--app-text-primary),
+
+      surface: var(--app-surface),
+      on-surface: var(--app-text-primary),
+      on-surface-variant: var(--app-text-secondary),
+
+      outline-variant: var(--app-border),
+
+      error: var(--app-danger),
+    )
+  );
+}

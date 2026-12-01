@@ -1,0 +1,135 @@
+
+:host {
+  display: flex;
+  min-height: 100%;
+  background-color: var(--app-sidebar-bg);
+  color: var(--app-sidebar-brand-text);
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  padding: var(--app-space-6) var(--app-space-3) var(--app-space-4);
+}
+
+// Identidade do sistema
+.brand {
+  display: flex;
+  align-items: center;
+  gap: var(--app-space-3);
+  padding: 0 var(--app-space-2) var(--app-space-6);
+  border-bottom: var(--app-border-width) solid var(--app-sidebar-border);
+}
+
+.brand-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--app-brand-icon-size);
+  height: var(--app-brand-icon-size);
+  flex-shrink: 0;
+  border-radius: var(--app-radius-lg);
+  background-color: var(--app-primary);
+  color: var(--app-on-primary);
+
+  mat-icon {
+    width: 26px;
+    height: 26px;
+    font-size: 26px;
+  }
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--app-space-1);
+}
+
+.brand-title {
+  font-size: var(--app-font-size-lg);
+  font-weight: var(--app-font-weight-bold);
+  line-height: var(--app-line-height-tight);
+}
+
+.brand-subtitle {
+  font-size: var(--app-font-size-xs);
+  color: var(--app-sidebar-text-muted);
+}
+
+// Navegação
+.navigation {
+  flex: 1;
+  padding-top: var(--app-space-6);
+}
+
+.menu-group {
+  margin-bottom: var(--app-space-6);
+}
+
+.group-title {
+  display: block;
+  padding: 0 var(--app-space-3);
+  margin-bottom: var(--app-space-3);
+  color: var(--app-sidebar-text-muted);
+  font-size: var(--app-font-size-xs);
+  font-weight: var(--app-font-weight-semibold);
+  letter-spacing: var(--app-letter-spacing-wide);
+  text-transform: uppercase;
+}
+
+.menu-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: var(--app-space-3);
+  min-height: var(--app-menu-item-height);
+  padding: var(--app-space-2) var(--app-space-3);
+  margin-bottom: var(--app-space-1);
+  border-radius: var(--app-radius-sm);
+  color: var(--app-sidebar-text);
+  font-size: var(--app-font-size-base);
+  text-decoration: none;
+  transition: background-color 150ms ease;
+
+  &:not(.disabled):not(.active):hover {
+    background-color: var(--app-sidebar-hover);
+  }
+
+  &.active {
+    background-color: var(--app-primary);
+    color: var(--app-on-primary);
+    font-weight: var(--app-font-weight-medium);
+  }
+
+  &.disabled {
+    opacity: 0.45;
+    cursor: default;
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--app-focus-ring);
+    outline-offset: -2px;
+  }
+
+  mat-icon {
+    flex-shrink: 0;
+    width: 22px;
+    height: 22px;
+    font-size: 22px;
+  }
+}
+
+// Rodapé lateral
+.sidebar-footer {
+  padding: var(--app-space-4) var(--app-space-3) 0;
+  border-top: var(--app-border-width) solid var(--app-sidebar-border);
+  color: var(--app-sidebar-text-muted);
+  font-size: var(--app-font-size-sm);
+}

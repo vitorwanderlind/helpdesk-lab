@@ -1,0 +1,71 @@
+
+<aside class="sidebar">
+
+  <div class="brand">
+    <div class="brand-icon">
+      <mat-icon fontSet="material-symbols-outlined">
+        support_agent
+      </mat-icon>
+    </div>
+
+    <div class="brand-text">
+      <span class="brand-title">HelpDesk Lab</span>
+      <span class="brand-subtitle">Gestão de suporte</span>
+    </div>
+  </div>
+
+  <nav class="navigation" aria-label="Menu principal">
+
+    @for (group of menuGroups; track group.label) {
+
+      <div class="menu-group">
+
+        <span class="group-title">
+          {{ group.label }}
+        </span>
+
+        <ul class="menu-list">
+
+          @for (item of group.items; track item.route) {
+
+            <li>
+                @if (item.enabled) {
+                    <a
+                    class="menu-item"
+                    [routerLink]="item.route"
+                    routerLinkActive="active"
+                    ariaCurrentWhenActive="page"
+                    (click)="itemSelected.emit()"
+                    >
+                    <mat-icon fontSet="material-symbols-outlined">
+                        {{ item.icon }}
+                    </mat-icon>
+
+                    <span>{{ item.label }}</span>
+                    </a>
+                } @else {
+                    <span class="menu-item disabled" aria-disabled="true">
+                    <mat-icon fontSet="material-symbols-outlined">
+                        {{ item.icon }}
+                    </mat-icon>
+
+                    <span>{{ item.label }}</span>
+                    </span>
+                }
+            </li>
+
+          }
+
+        </ul>
+
+      </div>
+
+    }
+
+  </nav>
+
+  <div class="sidebar-footer">
+    HelpDesk Lab
+  </div>
+
+</aside>

@@ -1,0 +1,23 @@
+
+<div
+  class="loading-state"
+  [attr.data-size]="size()"
+  role="status"
+>
+  <mat-spinner
+    [diameter]="diameter()"
+    aria-hidden="true"
+  />
+
+  <div class="loading-state-content">
+    <p class="loading-state-title">
+      {{ title() }}
+    </p>
+
+    @if (description()) {
+      <p class="loading-state-description">
+        {{ description() }}
+      </p>
+    }
+  </div>
+</div>

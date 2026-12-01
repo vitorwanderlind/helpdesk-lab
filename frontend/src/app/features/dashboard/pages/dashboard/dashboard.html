@@ -1,0 +1,17 @@
+
+<app-page-header
+  title="Dashboard"
+  description="Visão geral do sistema de atendimento."
+/>
+
+<section class="stats-grid" aria-label="Indicadores de chamados">
+  @for (stat of stats; track stat.title) {
+    <app-stat-card
+      [title]="stat.title"
+      [value]="stat.value"
+      [icon]="stat.icon"
+      [description]="stat.description ?? ''"
+      [variant]="stat.variant ?? 'primary'"
+    />
+  }
+</section>

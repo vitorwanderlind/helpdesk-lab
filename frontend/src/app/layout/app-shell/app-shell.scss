@@ -1,0 +1,45 @@
+
+:host {
+  display: block;
+}
+
+.app-shell {
+  height: 100dvh;
+  background-color: var(--app-background);
+}
+
+.sidebar {
+  width: min(var(--app-sidebar-width), 85vw);
+  background-color: var(--app-sidebar-bg);
+  border-radius: 0;
+  border: 0;
+}
+
+.main-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+
+.main-content {
+  flex: 1;
+  padding: var(--app-content-padding);
+  background-color: var(--app-background);
+}
+
+.footer {
+  padding: var(--app-space-4) var(--app-space-6);
+  background-color: var(--app-surface);
+  border-top: var(--app-border-width) solid var(--app-border);
+  color: var(--app-text-secondary);
+}
+
+@media (max-width: 767.98px) {
+  .main-content {
+    padding: var(--app-content-padding-mobile);
+  }
+
+  .footer {
+    padding: var(--app-space-3) var(--app-space-4);
+  }
+}

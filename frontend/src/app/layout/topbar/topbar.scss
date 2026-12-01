@@ -1,0 +1,114 @@
+
+:host {
+  display: block;
+}
+
+// Estrutura da Topbar
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  min-height: var(--app-topbar-height);
+  height: auto;
+  padding: var(--app-space-2) var(--app-space-6);
+  background-color: var(--app-surface);
+  border-bottom: var(--app-border-width) solid var(--app-border);
+}
+
+.topbar-left,
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: var(--app-space-3);
+}
+
+.topbar-title {
+  color: var(--app-text-primary);
+  font-size: var(--app-font-size-base);
+  font-weight: var(--app-font-weight-medium);
+}
+
+.separator {
+  width: var(--app-border-width);
+  height: var(--app-space-7);
+  background-color: var(--app-border);
+}
+
+// Menu do usuário
+.profile-button {
+  display: flex;
+  align-items: center;
+  gap: var(--app-space-2);
+  padding: var(--app-space-2);
+  border: 0;
+  border-radius: var(--app-radius-md);
+  background: transparent;
+  color: var(--app-text-primary);
+  font: inherit;
+  cursor: pointer;
+
+  &:hover {
+    background-color: var(--app-surface-hover);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--mat-sys-primary);
+    outline-offset: 2px;
+  }
+}
+
+// Avatar
+.avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--app-avatar-size);
+  height: var(--app-avatar-size);
+  flex-shrink: 0;
+  border-radius: var(--app-radius-full);
+  background-color: var(--app-primary-soft);
+  color: var(--app-primary);
+  font-size: var(--app-font-size-md);
+  font-weight: var(--app-font-weight-semibold);
+}
+
+// Informações do usuário
+.profile-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--app-space-1);
+}
+
+.profile-name {
+  font-size: var(--app-font-size-md);
+  font-weight: var(--app-font-weight-semibold);
+}
+
+.profile-role {
+  color: var(--app-text-secondary);
+  font-size: var(--app-font-size-xs);
+  font-weight: var(--app-font-weight-regular);
+}
+
+// Responsividade
+@media (max-width: 767.98px) {
+  .topbar {
+    min-height: var(--app-topbar-height-mobile);
+    padding: var(--app-space-1) var(--app-space-2);
+  }
+
+  .topbar-left,
+  .topbar-right {
+    gap: var(--app-space-1);
+  }
+
+  .topbar-title,
+  .profile-info,
+  .separator {
+    display: none;
+  }
+
+  .profile-button {
+    padding: var(--app-space-1);
+  }
+}
